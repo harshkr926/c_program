@@ -1,0 +1,15 @@
+#include<stdio.h>
+int main(){
+    int a;
+    printf("enter first numbers: ");
+    scanf("%d",&a);
+    int b;
+    printf("enter second numbers: ");
+    scanf("%d",&b);
+    a=a+b;
+    b=a-b;
+    a=a-b;
+    printf("A=%d",a);
+    printf("\nB=%d",b);
+    return 0;
+}
